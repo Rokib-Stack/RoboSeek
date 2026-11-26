@@ -1,0 +1,46 @@
+I am building a React ecommerce website using Vite, React Router DOM, and Tailwind CSS v4.
+
+I want you to redesign my existing Home Page, Navbar, and Footer to look modern, clean, professional, and production-ready.
+
+First, inspect my existing project structure and understand how the current components, routes, and pages are connected.
+
+### 1. Navbar
+- Create a modern, clean ecommerce navbar.
+- Add a professional brand/logo area.
+- Add navigation links: Home, Products, Cart, Checkout.
+- Use proper spacing, alignment, hover effects, and typography.
+- Make it responsive for mobile and desktop.
+- Do not break existing React Router links.
+
+### 2. Home Page
+- Create an attractive ecommerce homepage.
+- Add a professional hero section with a headline, short description, CTA buttons, and a suitable product-related visual.
+- Add featured products section.
+- Add product category cards if suitable.
+- Add a promotional banner.
+- Keep the design clean and easy to navigate.
+- Use reusable React components where appropriate.
+
+### 3. Footer
+- Create a professional ecommerce footer.
+- Include brand information, useful links, customer support links, and social media placeholders.
+- Use a clean layout and responsive design.
+
+### 4. Design Requirements
+- Use Tailwind CSS v4 for styling.
+- Use a consistent color palette.
+- Use modern spacing, typography, rounded corners, and subtle shadows.
+- Make the entire design responsive.
+- Avoid excessive gradients, unnecessary animations, and clutter.
+- Make it look like a real ecommerce website, not an AI-generated template.
+
+### 5. Important Development Rules
+- Preserve my existing project structure.
+- Do not remove existing routes or functionality.
+- Do not modify package.json unless absolutely necessary.
+- Reuse existing components whenever possible.
+- Do not introduce unnecessary dependencies.
+- Keep code clean and beginner-friendly.
+- Do not modify unrelated files.
+
+First explain which files you plan to modify. Then implement the changes and tell me what you changed.
